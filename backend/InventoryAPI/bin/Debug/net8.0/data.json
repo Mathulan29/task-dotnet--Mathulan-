@@ -1,0 +1,67 @@
+{
+  "Products": [
+    {
+      "Id": "1",
+      "ProductName": "Laptop",
+      "ProductCode": "ELEC-001",
+      "CategoryId": "1",
+      "Price": 100,
+      "StockQuantity": 15,
+      "Status": "Active",
+      "CreatedAt": "2025-11-18T04:29:38.161852Z",
+      "UpdatedAt": "2025-11-18T04:42:45.7914342Z"
+    },
+    {
+      "Id": "2",
+      "ProductName": "T-Shirt",
+      "ProductCode": "CLO-001",
+      "CategoryId": "2",
+      "Price": 19.99,
+      "StockQuantity": 3,
+      "Status": "Active",
+      "CreatedAt": "2025-11-18T04:29:38.1620456Z",
+      "UpdatedAt": "2025-11-18T04:29:38.1620456Z"
+    },
+    {
+      "Id": "9dc949c3-5179-48cf-864d-e18ce4922982",
+      "ProductName": "Testing",
+      "ProductCode": "test-143",
+      "CategoryId": "5b9bad4c-03a5-49e8-bb83-6f26fc27e11b",
+      "Price": 50,
+      "StockQuantity": 7,
+      "Status": "Active",
+      "CreatedAt": "2025-11-18T04:41:34.0154637Z",
+      "UpdatedAt": "2025-11-18T04:42:57.8274722Z"
+    }
+  ],
+  "Categories": [
+    {
+      "Id": "1",
+      "Name": "Electronics",
+      "Description": "Electronic devices and accessories",
+      "CreatedAt": "2025-11-18T04:29:38.1616412Z",
+      "UpdatedAt": "2025-11-18T04:29:38.1616416Z"
+    },
+    {
+      "Id": "2",
+      "Name": "Clothing",
+      "Description": "Apparel and fashion items",
+      "CreatedAt": "2025-11-18T04:29:38.1617503Z",
+      "UpdatedAt": "2025-11-18T04:29:38.1617505Z"
+    },
+    {
+      "Id": "3",
+      "Name": "Food \u0026 Beverages",
+      "Description": "Food items and drinks",
+      "CreatedAt": "2025-11-18T04:29:38.161751Z",
+      "UpdatedAt": "2025-11-18T04:29:38.161751Z"
+    },
+    {
+      "Id": "5b9bad4c-03a5-49e8-bb83-6f26fc27e11b",
+      "Name": "TestingNewCategory",
+      "Description": "new description",
+      "CreatedAt": "2025-11-18T04:42:09.1701502Z",
+      "UpdatedAt": "2025-11-18T04:42:09.1701503Z"
+    }
+  ]
+}
